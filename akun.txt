@@ -1,0 +1,8 @@
+Email: admin@library.com
+Password: password
+Librarian (Petugas):
+Email: librarian@library.com
+Password: password
+Member (Anggota):
+Email: member@library.com
+Password: password

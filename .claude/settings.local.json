@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer create-project:*)",
+      "Bash(composer require:*)",
+      "Bash(php artisan:*)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(powershell:*)",
+      "Bash(for file in index.blade.php create.blade.php edit.blade.php show.blade.php)",
+      "Bash(do sed -i \"s/$prefix ''/$prefix . ''/g\" \"$file\")",
+      "Bash(done)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
